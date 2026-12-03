@@ -1,7 +1,7 @@
 <div align="center">
 
 <!-- Banner Animado -->
-<img src="https://github.com/user-attachments/assets/ac5b0841-1009-4f90-b627-ad2da70f2159" width="100%" alt="Banner" />
+<img src="./Banner.jpg" width="100%" alt="Banner" />
 
 <br><br>
 
